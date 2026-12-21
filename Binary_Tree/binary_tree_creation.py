@@ -59,3 +59,8 @@ def postordertraversal(root):
 print("Postorder traversal :", end=" ")
 postordertraversal(n1)
 print("\n")
+
+'''
+TC = O(N)
+SC = O(H) h = height of the tree
+'''
